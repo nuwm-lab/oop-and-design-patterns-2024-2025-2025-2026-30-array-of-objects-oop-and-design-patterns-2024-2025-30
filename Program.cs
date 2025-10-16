@@ -12,6 +12,7 @@ public struct Point3D
         X = x;
         Y = y;
         Z = z;
+        // intetwetsdt
     }
 
     
